@@ -543,13 +543,13 @@
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BreadO#ObjectProperty4"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class14"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BreadO#ObjectProperty4"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class14"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
@@ -1001,7 +1001,7 @@
     <!-- http://www.semanticweb.org/ontologies/BreadO#Class50 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class50">
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Levened Bread</rdfs:label>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Leavened Bread</rdfs:label>
         <owl:equivalentClass>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -1040,7 +1040,7 @@
     <!-- http://www.semanticweb.org/ontologies/BreadO#Class51 -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class51">
-        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unlevened Bread</rdfs:label>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unleavened Bread</rdfs:label>
         <owl:equivalentClass>
             <owl:Class>
                 <owl:intersectionOf rdf:parseType="Collection">
@@ -1087,6 +1087,12 @@
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class1"/>
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BreadO#ObjectProperty3"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class93"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BreadO#ObjectProperty2"/>
                 <owl:someValuesFrom>
                     <owl:Class>
@@ -1129,12 +1135,6 @@
                         </owl:intersectionOf>
                     </owl:Class>
                 </owl:someValuesFrom>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BreadO#ObjectProperty3"/>
-                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class93"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
@@ -2239,25 +2239,6 @@
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class14"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class15"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class16"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class18"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class26"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class27"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class68"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class75"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class78"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class82"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class87"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class89"/>
-            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class90"/>
-        </owl:members>
-    </rdf:Description>
-    <rdf:Description>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-        <owl:members rdf:parseType="Collection">
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class56"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class57"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class71"/>
@@ -2278,6 +2259,25 @@
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class62"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class69"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class70"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class14"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class15"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class16"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class18"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class26"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class27"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class68"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class75"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class78"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class82"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class87"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class89"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class90"/>
         </owl:members>
     </rdf:Description>
     <rdf:Description>
