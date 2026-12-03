@@ -144,7 +144,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class100">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Buckwheat Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -303,6 +303,33 @@
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class105">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lard</rdfs:label>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class5"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BreadO#Class106 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class106">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Flouor Style</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BreadO#Class107 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class107">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Malted Flour</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class106"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ontologies/BreadO#Class108 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class108">
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Flour type</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
     </owl:Class>
     
 
@@ -533,7 +560,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class28">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">White Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class106"/>
     </owl:Class>
     
 
@@ -542,7 +569,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class29">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wholemeal Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class106"/>
     </owl:Class>
     
 
@@ -560,7 +587,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class30">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bread Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class106"/>
     </owl:Class>
     
 
@@ -569,7 +596,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class31">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wheat Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -578,7 +605,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class32">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rye Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -737,6 +764,12 @@
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class41">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mixing</rdfs:label>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class2"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/BreadO#ObjectProperty4"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class5"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
     </owl:Class>
     
 
@@ -1670,7 +1703,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class60">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oat Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -1679,7 +1712,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class61">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Corn Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -1697,7 +1730,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class63">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barley Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -2414,7 +2447,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class91">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spelt Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -2423,7 +2456,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class92">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Millet Flour</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class6"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class108"/>
     </owl:Class>
     
 
@@ -2780,6 +2813,15 @@
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class90"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class98"/>
             <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class99"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class107"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class28"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class29"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class30"/>
         </owl:members>
     </rdf:Description>
 </rdf:RDF>
