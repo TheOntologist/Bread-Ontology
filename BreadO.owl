@@ -842,7 +842,6 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/ontologies/BreadO#Class18">
         <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Raising Agent</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class18"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/BreadO#Class5"/>
     </owl:Class>
     
